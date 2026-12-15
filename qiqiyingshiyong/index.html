@@ -1,0 +1,782 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>琪棋影视_影视制作与视频创作机构_琪棋影视作品与团队</title>
+<meta name="description" content="琪棋影视是一家专注影视制作、品牌宣传片、短视频创作与后期剪辑的专业机构，提供从创意策划到拍摄制作的一站式服务，用镜头呈现品牌故事。">
+<meta name="keywords" content="琪棋影视,影视制作,宣传片拍摄,短视频创作,视频后期">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1b4b6b;
+  --brand-2:#2e7d9a;
+  --accent:#e0843c;
+  --ink:#1f2a33;
+  --muted:#5f6f7a;
+  --line:#dbe4ea;
+  --bg:#f4f7f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(24,58,80,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.35rem;font-weight:800;color:var(--brand);letter-spacing:.02em}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(224,132,60,.18)}
+nav.main-nav ul{display:flex;gap:1.3rem;flex-wrap:wrap}
+nav.main-nav a{font-size:.94rem;color:var(--muted);padding:.3rem .1rem;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--brand);border-bottom-color:var(--accent)}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.35rem;
+  border:1px solid transparent;border-radius:999px;cursor:pointer;
+  font-size:.92rem;padding:.55rem 1.25rem;font-weight:600;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:transparent;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;font-size:1.1rem;padding:.35rem .7rem;cursor:pointer;color:var(--brand)}
+
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#12384f 0%,#1b4b6b 45%,#2e7d9a 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-10%;top:-30%;width:60vw;height:60vw;max-width:680px;max-height:680px;
+  background:radial-gradient(circle,rgba(224,132,60,.28),transparent 68%);border-radius:50%;
+}
+.hero-inner{position:relative;z-index:2;padding:5rem 0 4.5rem;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.8rem,4vw,2.9rem);line-height:1.3;font-weight:800;margin-bottom:1rem}
+.hero h1 .hl{color:#ffd9b8}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.1rem);color:#d7e6ef;max-width:34em;margin-bottom:1.6rem}
+.hero-tags{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.hero-tags span{font-size:.82rem;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:.3rem .85rem;color:#eaf3f8}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.hero-cta .btn-primary{background:var(--accent)}
+.hero-cta .btn-primary:hover{background:#c9702d}
+.hero-cta .btn-ghost{color:#fff;border-color:rgba(255,255,255,.5)}
+.hero-cta .btn-ghost:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.18)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+section{padding:4rem 0}
+.sec-head{max-width:42rem;margin-bottom:2.2rem}
+.sec-head .kicker{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.18em;color:var(--accent);text-transform:uppercase;margin-bottom:.5rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand);line-height:1.35}
+.sec-head p{color:var(--muted);margin-top:.7rem;font-size:.98rem}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfd4df}
+.card h3{font-size:1.08rem;color:var(--brand);margin-bottom:.5rem}
+.card p{font-size:.94rem;color:var(--muted)}
+.card .num{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.14em}
+
+.works-tools{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.work{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.work:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.work figure{overflow:hidden}
+.work img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.work:hover img{transform:scale(1.05)}
+.work-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.work-body h3{font-size:1.02rem;color:var(--ink)}
+.work-body .meta{font-size:.8rem;color:var(--accent);font-weight:600}
+.work-body p{font-size:.9rem;color:var(--muted);flex:1}
+.work-foot{display:flex;justify-content:space-between;align-items:center;margin-top:.6rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .8rem;
+  font-size:.84rem;color:var(--muted);cursor:pointer;transition:.2s;display:inline-flex;gap:.35rem;align-items:center;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#fdf1e7;border-color:var(--accent);color:#c9702d}
+.fav-btn{
+  border:none;background:none;cursor:pointer;font-size:1.05rem;color:#b9c6ce;transition:.2s;line-height:1;
+}
+.fav-btn:hover{color:var(--accent);transform:scale(1.15)}
+.fav-btn.faved{color:var(--accent)}
+
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 240px;min-width:0;padding:.65rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;color:var(--ink);outline:none;background:#fff;transition:border-color .2s,box-shadow .2s;
+}
+.search-row input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(46,125,154,.16)}
+.search-row .btn-primary{flex:0 0 auto}
+.result-tip{font-size:.88rem;color:var(--muted);margin-bottom:1rem}
+.empty-tip{display:none;padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+.team-card{display:flex;gap:1rem;align-items:flex-start}
+.team-card img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:0 0 64px}
+.team-card h3{font-size:1rem;margin-bottom:.2rem}
+.team-card .role{font-size:.82rem;color:var(--accent);font-weight:600;margin-bottom:.35rem}
+
+.timeline{border-left:2px solid var(--line);padding-left:1.4rem;display:grid;gap:1.4rem}
+.timeline .item{position:relative}
+.timeline .item::before{
+  content:"";position:absolute;left:-1.86rem;top:.45rem;width:.75rem;height:.75rem;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px #fdf1e7;
+}
+.timeline h3{font-size:1.02rem;color:var(--brand)}
+.timeline .year{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.1em}
+.timeline p{font-size:.93rem;color:var(--muted)}
+
+.faq{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .ico{color:var(--accent);font-weight:700;transition:transform .25s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;font-size:.93rem;color:var(--muted)}
+
+.cta-band{
+  background:linear-gradient(100deg,#1b4b6b,#2e7d9a);color:#fff;border-radius:20px;
+  padding:2.6rem 2rem;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.4rem;
+}
+.cta-band h2{font-size:clamp(1.3rem,2.6vw,1.8rem);margin-bottom:.4rem}
+.cta-band p{color:#d7e6ef;font-size:.95rem}
+.cta-band .btn-primary{background:var(--accent)}
+.cta-band .btn-primary:hover{background:#c9702d}
+
+footer.site{background:#122c3d;color:#c9d9e4;padding:3rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.foot-grid p,.foot-grid li{font-size:.9rem;color:#a9c0cf;margin-bottom:.5rem}
+.foot-grid a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8aa6b8}
+.copy-btn{
+  background:none;border:1px solid rgba(255,255,255,.3);color:#c9d9e4;border-radius:999px;
+  padding:.22rem .8rem;font-size:.78rem;cursor:pointer;transition:.2s;
+}
+.copy-btn:hover{border-color:#fff;color:#fff}
+
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#122c3d;color:#fff;font-size:.9rem;padding:.6rem 1.2rem;border-radius:999px;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.5rem 0}
+  .hero-figure{order:-1;max-width:560px}
+  .grid-3,.work-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.8rem 4%;box-shadow:var(--shadow);
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.2rem}
+  nav.main-nav a{display:block;padding:.6rem .2rem;border-bottom:1px solid var(--line)}
+  .menu-toggle{display:inline-block}
+  .nav-actions .btn-ghost{display:none}
+  .grid-3,.grid-2,.work-grid{grid-template-columns:1fr}
+  section{padding:2.8rem 0}
+  .cta-band{flex-direction:column;align-items:flex-start;padding:2rem 1.4rem}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-inner{padding:2.6rem 0}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"琪棋影视",
+  "url":"https://www.qiqifilm.example",
+  "description":"琪棋影视专注影视制作、品牌宣传片、短视频创作与视频后期剪辑的一站式服务机构。",
+  "foundingDate":"2016",
+  "areaServed":"中国",
+  "knowsAbout":["影视制作","宣传片拍摄","短视频创作","视频后期"],
+  "sameAs":["https://www.qiqifilm.example/about"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot"></span>琪棋影视</a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#services">制作服务</a></li>
+        <li><a href="#works">作品案例</a></li>
+        <li><a href="#team">主创团队</a></li>
+        <li><a href="#story">发展历程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#works">看作品</a>
+      <a class="btn btn-primary" href="#contact">预约沟通</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>琪棋影视，用镜头讲好每一个<span class="hl">值得被记住</span>的故事</h1>
+        <p class="lead">琪棋影视成立于 2016 年，是一支从创意策划、脚本分镜到拍摄制作、后期调色全流程自持的影视制作团队。我们为品牌、机构与创作者提供宣传片、短视频、纪录片与商业广告的一站式制作服务，让内容既有质感的画面，也有能打动人的叙事。</p>
+        <div class="hero-tags">
+          <span>品牌宣传片</span>
+          <span>短视频创作</span>
+          <span>纪录片制作</span>
+          <span>后期剪辑调色</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">浏览作品案例</a>
+          <a class="btn btn-ghost" href="#services">了解制作服务</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=70" alt="琪棋影视拍摄团队在片场调试摄影设备" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About QIQI FILM</span>
+        <h2>关于琪棋影视：一支把细节当作品的工作室</h2>
+        <p>琪棋影视相信，影像的价值不在于器材多贵，而在于是否准确地把人的情绪、品牌的气质和故事的分寸感保留下来。我们用十年时间，把这句话落实在每一个项目里。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <span class="num">01 / 我们是谁</span>
+          <h3>从脚本到成片的全流程团队</h3>
+          <p>琪棋影视由导演、编剧、摄影指导、灯光师、剪辑师与调色师组成固定班底，核心成员平均从业八年以上。我们不做简单的素材拼接，而是从需求梳理开始，先想清楚“为什么拍”，再讨论“怎么拍”。每一个项目都会配备专属制片跟进进度，让沟通成本降到最低。</p>
+        </div>
+        <div class="card">
+          <span class="num">02 / 我们坚持</span>
+          <h3>真实质感优先于过度包装</h3>
+          <p>在琪棋影视的工作方法里，画面风格要服务于内容本身。品牌宣传片讲究气质统一，短视频讲究节奏与信息密度，纪录片讲究耐心与观察。我们拒绝套模板式的拍摄方案，每一次开场镜头都为这个项目单独设计，让成片经得起反复观看。</p>
+        </div>
+      </div>
+      <div class="grid-3" style="margin-top:1.4rem">
+        <div class="card">
+          <h3>创意策划</h3>
+          <p>从品牌定位与传播目标出发，梳理核心信息，产出创意方向、脚本大纲与分镜脚本，让拍摄有据可依。</p>
+        </div>
+        <div class="card">
+          <h3>拍摄执行</h3>
+          <p>自有摄影与灯光设备，覆盖棚拍、外景、纪实跟拍多种场景，现场配备监看与备份流程，素材安全可追溯。</p>
+        </div>
+        <div class="card">
+          <h3>后期制作</h3>
+          <p>剪辑、特效包装、配音配乐、调色一站式完成，支持多版本输出，适配大屏、竖屏与社交平台多种投放场景。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Services</span>
+        <h2>琪棋影视的制作服务矩阵</h2>
+        <p>按项目类型划分四条主线，每条主线都有标准化的制作流程与交付清单，方便你快速判断适合哪种合作方式。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <span class="num">SERVICE 01</span>
+          <h3>品牌宣传片</h3>
+          <p>适合企业形象升级、年度汇报与招商场景。琪棋影视会先做访谈与资料梳理，再确定叙事结构，通常交付 3 至 8 分钟的成片与 30 秒精华版，兼顾完整表达与传播效率。</p>
+        </div>
+        <div class="card">
+          <span class="num">SERVICE 02</span>
+          <h3>短视频创作</h3>
+          <p>面向社交平台的竖屏内容，强调前三秒钩子与信息节奏。琪棋影视提供选题库、脚本模板与批量拍摄方案，帮助账号保持稳定更新，同时维持统一的视觉调性。</p>
+        </div>
+        <div class="card">
+          <span class="num">SERVICE 03</span>
+          <h3>纪录片与人物专访</h3>
+          <p>以观察式拍摄为主，适合品牌故事、创始人影像与行业纪实。前期做足功课，现场尊重被拍摄者的节奏，后期用克制的剪辑保留真实感。</p>
+        </div>
+        <div class="card">
+          <span class="num">SERVICE 04</span>
+          <h3>商业广告与产品片</h3>
+          <p>聚焦产品质感与卖点呈现，包含布光方案、道具置景与动态镜头设计。琪棋影视擅长用细节特写传递品质感，成片适配电商详情页与线下大屏。</p>
+        </div>
+        <div class="card">
+          <span class="num">SERVICE 05</span>
+          <h3>后期剪辑与调色</h3>
+          <p>为已有素材的团队提供二次创作服务，包括结构重剪、字幕包装、声音设计与色彩统一，让素材重新获得叙事价值。</p>
+        </div>
+        <div class="card">
+          <span class="num">SERVICE 06</span>
+          <h3>活动与现场记录</h3>
+          <p>发布会、论坛、年会等活动的多机位记录，当天出快剪，三天内交付完整版，兼顾时效与成片质量。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Selected Works</span>
+        <h2>琪棋影视作品案例</h2>
+        <p>以下为琪棋影视近年来参与制作的代表项目，覆盖品牌、文化、生活与公益等方向。点击标签筛选，或直接搜索关键词查找你感兴趣的作品类型。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="workSearch" placeholder="搜索作品名称或类型，例如：品牌、纪录片" aria-label="搜索作品">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+      <div class="works-tools" role="group" aria-label="作品标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="品牌">品牌</button>
+        <button class="chip" data-filter="文化">文化</button>
+        <button class="chip" data-filter="生活">生活</button>
+        <button class="chip" data-filter="公益">公益</button>
+      </div>
+      <p class="result-tip" id="resultTip">当前展示全部 6 个作品</p>
+
+      <div class="work-grid" id="workGrid">
+        <article class="work" data-tag="品牌" data-title="制造业品牌形象宣传片">
+          <figure><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="琪棋影视制造业品牌形象宣传片拍摄现场" loading="lazy"></figure>
+          <div class="work-body">
+            <span class="meta">品牌宣传片 · 5 分钟</span>
+            <h3>制造业品牌形象宣传片</h3>
+            <p>以一线工人的手部动作与车间光线为叙事线索，呈现一家制造企业三十年间的工艺沉淀，弱化解说、强化画面叙事。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" data-likes="86">♡ <span>86</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏该作品">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="文化" data-title="城市文化纪录片">
+          <figure><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="琪棋影视城市文化纪录片中的街巷取景画面" loading="lazy"></figure>
+          <div class="work-body">
+            <span class="meta">纪录片 · 22 分钟</span>
+            <h3>城市文化纪录片</h3>
+            <p>跟踪拍摄三位老城区手艺人一整年，用四季变化串起城市记忆，入围两个地方影像展映单元。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" data-likes="124">♡ <span>124</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏该作品">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="生活" data-title="生活方式短视频系列">
+          <figure><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="琪棋影视生活方式短视频系列拍摄的桌面与咖啡场景" loading="lazy"></figure>
+          <div class="work-body">
+            <span class="meta">短视频 · 竖屏 12 集</span>
+            <h3>生活方式短视频系列</h3>
+            <p>为家居品牌打造竖屏内容栏目，用日常场景讲述收纳与光线的关系，单条最高播放量突破八十万。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" data-likes="201">♡ <span>201</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏该作品">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="公益" data-title="乡村教育公益短片">
+          <figure><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=70" alt="琪棋影视公益短片记录的乡村课堂与孩子" loading="lazy"></figure>
+          <div class="work-body">
+            <span class="meta">公益短片 · 8 分钟</span>
+            <h3>乡村教育公益短片</h3>
+            <p>琪棋影视志愿者团队深入山区拍摄两周，记录支教老师的日常，成片用于公益项目的年度传播。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" data-likes="167">♡ <span>167</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏该作品">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="品牌" data-title="科技产品发布片">
+          <figure><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=70" alt="琪棋影视科技产品发布片拍摄的团队协作场景" loading="lazy"></figure>
+          <div class="work-body">
+            <span class="meta">产品片 · 90 秒</span>
+            <h3>科技产品发布片</h3>
+            <p>用微距镜头与慢动作呈现产品结构细节，配合极简配乐，完成发布会开场视频与电商主图视频双版本。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" data-likes="58">♡ <span>58</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏该作品">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="文化" data-title="地方非遗人物专访">
+          <figure><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="琪棋影视非遗人物专访拍摄的书籍与手作工具" loading="lazy"></figure>
+          <div class="work-body">
+            <span class="meta">人物专访 · 15 分钟</span>
+            <h3>地方非遗人物专访</h3>
+            <p>以半纪实方式记录一位非遗传承人的工作台与生活动线，用自然光还原手艺人的日常质感。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" data-likes="93">♡ <span>93</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏该作品">☆</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的作品，试试其他关键词或切换标签。</div>
+    </div>
+  </section>
+
+  <section id="team" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Team</span>
+        <h2>琪棋影视主创团队</h2>
+        <p>稳定的小团队，意味着每一次合作都能由你认识的人负责到底。琪棋影视的项目从前期沟通到最终交付，核心成员全程在场。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card team-card">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=70" alt="琪棋影视导演林舟的工作照" loading="lazy">
+          <div>
+            <h3>林舟</h3>
+            <p class="role">导演 / 创意总监</p>
+            <p>十年影视制作经验，擅长在有限预算内找到叙事重心，主导过琪棋影视多个品牌宣传片与纪录片项目，习惯在拍摄前把每一个镜头画成简笔分镜。</p>
+          </div>
+        </div>
+        <div class="card team-card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=70" alt="琪棋影视制片人苏晴的工作照" loading="lazy">
+          <div>
+            <h3>苏晴</h3>
+            <p class="role">制片人</p>
+            <p>负责琪棋影视项目排期与资源统筹，对拍摄流程中的时间节点有极强的把控力，是团队里最能让客户安心的那个人。</p>
+          </div>
+        </div>
+        <div class="card team-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=70" alt="琪棋影视摄影指导陈默的工作照" loading="lazy">
+          <div>
+            <h3>陈默</h3>
+            <p class="role">摄影指导</p>
+            <p>偏爱自然光与稳定构图，认为画面的高级感来自克制。在琪棋影视负责镜头语言设计，也常参与后期调色环节。</p>
+          </div>
+        </div>
+        <div class="card team-card">
+          <img src="https://images.unsplash.com/photo-1542206395-9feb3edaa68d?auto=format&fit=crop&w=160&q=70" alt="琪棋影视剪辑师何岩的工作照" loading="lazy">
+          <div>
+            <h3>何岩</h3>
+            <p class="role">后期主管</p>
+            <p>对节奏极为敏感，擅长在素材中寻找情绪转折点。琪棋影视的成片大多经他之手完成最终结构梳理与声音设计。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Milestones</span>
+        <h2>琪棋影视发展历程</h2>
+        <p>从三人的小工作室到现在的全流程团队，琪棋影视的每一步都来自具体项目的积累。</p>
+      </div>
+      <div class="timeline">
+        <div class="item">
+          <span class="year">2016</span>
+          <h3>琪棋影视工作室成立</h3>
+          <p>三名成员在城东一间七十平米的工作室起步，首单是为一间独立咖啡馆拍摄开业短片，最终成片被店方循环播放了两年。</p>
+        </div>
+        <div class="item">
+          <span class="year">2018</span>
+          <h3>组建固定拍摄班底</h3>
+          <p>摄影、灯光与录音岗位补齐，琪棋影视开始承接完整商业制作项目，同年完成第一个十分钟级纪录片。</p>
+        </div>
+        <div class="item">
+          <span class="year">2021</span>
+          <h3>建立后期制作中心</h3>
+          <p>搭建独立调色与剪辑空间，实现从拍摄到成片全部内部完成，交付周期平均缩短四成。</p>
+        </div>
+        <div class="item">
+          <span class="year">2024</span>
+          <h3>短视频内容线独立运营</h3>
+          <p>琪棋影视成立竖屏内容小组，为品牌客户提供长期内容共建服务，累计交付短视频超过六百条。</p>
+        </div>
+        <div class="item">
+          <span class="year">2026</span>
+          <h3>启动青年影像扶持计划</h3>
+          <p>面向刚入行的年轻创作者开放设备与场地支持，每年为三个纪录方向项目提供免费制作协助。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于琪棋影视合作的常见问题</h2>
+        <p>如果你正准备启动一个影像项目，这几个问题也许能帮你更快理清思路。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">琪棋影视的成片周期一般是多久？<span class="ico">+</span></button>
+          <div class="faq-a"><p>常规品牌宣传片从确认脚本到交付约四到六周，短视频单条制作约一周，活动类快剪可当天交付。具体排期会根据拍摄天数、后期复杂度与客户审核轮次调整，签约前会给出明确的节点表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">只做后期剪辑可以合作吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以。琪棋影视接受素材托管的纯后期项目，团队会先做素材评估，给出重剪方案与调色建议，再进入正式制作。若素材本身存在收音或曝光问题，也会提前如实说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">拍摄方案可以改到满意为止吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>脚本与分镜阶段提供三轮修改，进入拍摄后镜头内容锁定；后期粗剪阶段提供两轮结构调整。琪棋影视会在每个节点主动同步进度，尽量避免反复返工带来的时间消耗。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">外地项目如何安排？<span class="ico">+</span></button>
+          <div class="faq-a"><p>琪棋影视支持异地拍摄，会提前进行场地踏勘或远程沟通，设备通过物流与当地租赁结合的方式解决，差旅费用按实际发生单独核算，报价透明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把你的故事交给琪棋影视</h2>
+          <p>无论是一个还没成形的创意，还是一份已经写好的脚本，都欢迎和我们聊聊。我们会在两个工作日内回复。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <a class="btn btn-primary" href="mailto:hello@qiqifilm.example">发送合作邮件</a>
+          <button class="btn btn-ghost" type="button" id="copyMail" style="color:#fff;border-color:rgba(255,255,255,.5)">复制邮箱</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>琪棋影视</h3>
+        <p>专注影视制作、品牌宣传片与短视频创作的全流程影像团队，用克制的镜头语言，为品牌与人物留下经得起回看的影像。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于琪棋影视</a></li>
+          <li><a href="#services">制作服务</a></li>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#team">主创团队</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <p>邮箱：hello@qiqifilm.example</p>
+        <p>工作时间：周一至周五 10:00 - 19:00</p>
+        <p>项目咨询请附上需求简述与预期周期</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 琪棋影视 · 保留所有权利</span>
+      <span>影视制作 · 宣传片拍摄 · 短视频创作 · 后期剪辑</span>
+      <button class="copy-btn" type="button" id="copyLink">复制本页链接</button>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 作品筛选 + 搜索 */
+  var grid = document.getElementById('workGrid');
+  var works = Array.prototype.slice.call(grid.querySelectorAll('.work'));
+  var chips = document.querySelectorAll('.chip');
+  var searchInput = document.getElementById('workSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultTip = document.getElementById('resultTip');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+  var currentWord = '';
+
+  function updateWorks(){
+    var visible = 0;
+    works.forEach(function(w){
+      var tagMatch = (currentTag === 'all' || w.getAttribute('data-tag') === currentTag);
+      var text = (w.getAttribute('data-title') + ' ' + w.getAttribute('data-tag') + ' ' + w.querySelector('.meta').textContent).toLowerCase();
+      var wordMatch = (currentWord === '' || text.indexOf(currentWord.toLowerCase()) > -1);
+      var show = tagMatch && wordMatch;
+      w.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultTip.textContent = '当前展示 ' + visible + ' 个作品';
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentTag = c.getAttribute('data-filter');
+      updateWorks();
+    });
+  });
+
+  function doSearch(){
+    currentWord = searchInput.value.trim();
+    updateWorks();
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('input', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞 */
+  works.forEach(function(w){
+    var btn = w.querySelector('.like-btn');
+    var span = btn.querySelector('span');
+    var base = parseInt(btn.getAttribute('data-likes'), 10);
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var n = base + (liked ? 1 : 0);
+      span.textContent = n;
+      btn.innerHTML = (liked ? '♥' : '♡') + ' <span>' + n + '</span>';
+      if(liked) showToast('已点赞这个作品');
+    });
+  });
+
+  /* 收藏 */
+  works.forEach(function(w){
+    var fav = w.querySelector('.fav-btn');
+    fav.addEventListener('click', function(){
+      var on = fav.classList.toggle('faved');
+      fav.textContent = on ? '★' : '☆';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 复制邮箱 & 复制链接 */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('已复制：' + text);
+      }).catch(function(){
+        showToast('复制失败，请手动选择文本');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('已复制：' + text); }
+      catch(e){ showToast('复制失败，请手动选择文本'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyMail').addEventListener('click', function(){
+    copyText('hello@qiqifilm.example');
+  });
+  document.getElementById('copyLink').addEventListener('click', function(){
+    copyText(window.location.href);
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  updateWorks();
+})();
+</script>
+</body>
+</html>
